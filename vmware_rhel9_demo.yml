@@ -1,0 +1,13 @@
+- name: Simulate VMware RHEL9 deployment
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Start provisioning (demo)
+      debug:
+        msg: "Starting provisioning of a RHEL9 VM on VMware (simulation)"
+    - name: Simulate VM creation
+      debug:
+        msg: "VMware RHEL9 VM would be created here"
+    - name: End provisioning
+      debug:
+        msg: "Provisioning simulation complete"
